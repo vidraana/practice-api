@@ -109,4 +109,14 @@ public class OrderService {
             }
         }
     }
+
+    @Transactional
+    public void deleteOrder(UUID id) {
+
+        Order order = orderRepository.findById(id)
+                .orElseThrow(() -> new ResourceNotFoundException(
+                        "Order not found: " + id));
+
+        orderRepository.delete(order);
+    }
 }

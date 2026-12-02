@@ -2,6 +2,9 @@
 ### Local credentials ###
 .env
 
+# RSA keys
+/keys/
+
 HELP.md
 target/
 .mvn/wrapper/maven-wrapper.jar
